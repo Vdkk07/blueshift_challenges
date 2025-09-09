@@ -1,0 +1,6 @@
+[submodule "blueshift_anchor_vault"]
+	path = blueshift_anchor_vault
+	url = https://github.com/Vdkk07/blueshift_anchor_vault
+[submodule "blueshift_anchor_escrow"]
+	path = blueshift_anchor_escrow
+	url = https://github.com/Vdkk07/blueshift_anchor_escrow
