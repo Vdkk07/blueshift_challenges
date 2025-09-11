@@ -4,3 +4,6 @@
 [submodule "blueshift_anchor_escrow"]
 	path = blueshift_anchor_escrow
 	url = https://github.com/Vdkk07/blueshift_anchor_escrow
+[submodule "blueshift_anchor_flash_loan"]
+	path = blueshift_anchor_flash_loan
+	url = https://github.com/Vdkk07/blueshift_anchor_flash_loan
